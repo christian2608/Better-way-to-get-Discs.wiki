@@ -18,5 +18,5 @@ There are two types of music scores:
 * **Relic** - Trail Ruins
 ***
 ## How to create music scores
-Normal crafting: ![](https://imgur.com/a/tMxtVZ6)
-Crafting for uncommon and rare music scores: ![](https://imgur.com/a/lK7UcGx)
+Normal crafting: ![test](https://github.com/christian2608/Better-way-to-get-Discs/blob/main/Images/2025-01-28_23.23.57.png)
+Crafting for uncommon and rare music scores: ![test](https://github.com/christian2608/Better-way-to-get-Discs/blob/main/Images/2025-01-28_23.23.57_2.png)
